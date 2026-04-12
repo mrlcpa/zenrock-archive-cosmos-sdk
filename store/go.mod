@@ -24,7 +24,7 @@ require (
 	golang.org/x/exp v0.0.0-20240506185415-9bf2ced13842
 	google.golang.org/grpc v1.64.0
 	google.golang.org/protobuf v1.34.2
-	gotest.tools/v3 v3.5.1
+	gotest.tools/v3 v3.5.2
 )
 
 replace cosmossdk.io/core => ../core
